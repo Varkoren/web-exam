@@ -458,6 +458,8 @@ footer {
   border-radius: 30px;
 }
 .subscribe-form button {
+  display: grid;
+  place-items: center;
   flex: 0 0 44px;
   height: 44px;
   padding: 0;
@@ -859,4 +861,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     list-style: none;
     cursor: pointer;
   }
+}
+
+.social a + a {
+  margin-left: 10px;
 }
